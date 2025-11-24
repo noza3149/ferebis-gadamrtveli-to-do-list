@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(248, 248, 248);
+}
+#numberChange {
+  background-color: rgb(255, 255, 255);
+  width: 300px;
+  height: 200px;
+  text-align: center;
+  border: 2px solid rgb(3, 3, 3);
+  border-radius: 20px;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+.btn {
+  width: 60px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(61, 61, 61);
+  color: rgb(30, 255, 0);
+  font-size: 24px;
+  margin: 5px;
+}
+
+.reset {
+  width: 70px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(61, 61, 61);
+  color: rgb(255, 0, 0);
+  font-size: 24px;
+  margin: 5px;
+  margin-top: 30px;
+}
+
+.counter-text {
+  font-size: 50px;
+  font-weight: 600;
+  text-decoration: underline;
+  height: auto;
+  margin: 0 auto;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+#colors {
+  margin-top: 50px;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+.div-color {
+  width: 300px;
+  height: 200px;
+  border: 1px solid grey;
+  border-radius: 15px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.btnClr {
+  margin: 20px 5px;
+  width: 50px;
+  height: 30px;
+  border: 1px solid grey;
+  border-radius: 5px;
+  background-color: rgb(255, 255, 255);
+  font-weight: 600;
+}
+
+.history-div {
+  display: grid;
+  grid-template-columns: repeat(8, 30px);
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+.littleBox {
+  width: 30px;
+  height: 30px;
+}
+
+.redbtnClr {
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.orangeClr {
+  background-color: rgb(196, 128, 1);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.greenbtnClr {
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.yellowbtnClr {
+  background-color: rgb(253, 219, 27);
+  color: rgb(0, 0, 0);
+  border: none;
+  cursor: pointer;
+}
+
+.violetbtnClr {
+  background-color: rgb(215, 13, 255);
+  color: rgb(255, 255, 255);
+  border: none;
+  cursor: pointer;
+}
+
+#todo {
+  margin-top: 50px;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+
+.todoInput {
+  width: 300px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid grey;
+}
+
+.todoAdd {
+  width: 60px;
+  height: 30px;
+  margin: 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  background-color: rgb(255, 112, 94);
+  font-size: 20px;
+}
+
+.todoList {
+  font-size: 24px;
+  padding-left: 20px;
+  margin-top: 10px;
+}
